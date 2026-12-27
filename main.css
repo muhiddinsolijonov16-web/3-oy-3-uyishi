@@ -1,0 +1,361 @@
+/* Umumiy sozlamalar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'League Spartan', sans-serif;
+  color: #242b37;
+  line-height: 1.6;
+  background-color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 36px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+.divider {
+  width: 70px;
+  height: 2px;
+  background-color: #9e7f66;
+  margin-bottom: 30px;
+}
+
+/* Tugmalar */
+.btn {
+  display: inline-block;
+  padding: 18px 40px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.btn-outline-light {
+  border: 1px solid #ffffff;
+  color: #ffffff;
+  background: transparent;
+}
+
+.btn-outline-light:hover {
+  background: #ffffff;
+  color: #111111;
+}
+
+.btn-dark {
+  background: #111111;
+  color: #ffffff;
+  border: 1px solid #111111;
+}
+
+.btn-dark:hover {
+  background: #ffffff;
+  color: #111111;
+}
+
+/* 1. Hero bo'limi */
+.hero {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 60px 0 80px;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 480px;
+}
+
+.hero-text .logo {
+  display: inline-block;
+  margin-bottom: 80px;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  font-weight: 300;
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  color: #d1d1d1;
+  margin-bottom: 36px;
+}
+
+.hero-image img {
+  width: 480px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* 2. Afzalliklar */
+.features {
+  padding: 100px 0;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  margin-bottom: 100px;
+}
+
+.feature-row:last-child {
+  margin-bottom: 0;
+}
+
+.feature-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-img img {
+  width: 500px;
+  height: 560px;
+  object-fit: cover;
+  box-shadow: 0 30px 60px rgba(56, 66, 85, 0.25);
+}
+
+.feature-text {
+  max-width: 420px;
+}
+
+.feature-text h2 {
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.feature-text p {
+  font-size: 18px;
+  color: #4c4e52;
+}
+
+/* 3. Menyu bo'limi */
+.highlights {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 120px 0;
+}
+
+.highlights-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.highlights-intro {
+  max-width: 420px;
+}
+
+.highlights-intro h2 {
+  font-size: 42px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.highlights-intro p {
+  font-size: 18px;
+  color: #d1d1d1;
+}
+
+.menu-list {
+  flex: 1;
+  max-width: 540px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item img {
+  width: 128px;
+  height: 96px;
+  object-fit: cover;
+}
+
+.menu-item h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.menu-item p {
+  font-size: 15px;
+  color: #d1d1d1;
+}
+
+/* 4. Tadbirlar */
+.events {
+  padding: 120px 0;
+}
+
+.events-grid {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.events-img img {
+  width: 520px;
+  height: 540px;
+  object-fit: cover;
+  box-shadow: 0 30px 60px rgba(56, 66, 85, 0.25);
+}
+
+.events-text {
+  max-width: 420px;
+}
+
+.events-text h2 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.events-text p {
+  font-size: 18px;
+  color: #4c4e52;
+  margin-bottom: 32px;
+}
+
+.event-tabs {
+  list-style: none;
+  margin-top: 40px;
+}
+
+.event-tabs li {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #9b9b9b;
+  margin-bottom: 12px;
+}
+
+.event-tabs li.active {
+  color: #111111;
+}
+
+/* 5. CTA Banner */
+.cta {
+  background-color: #1c1c1c;
+  color: #ffffff;
+  padding: 80px 0;
+}
+
+.cta-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cta h2 {
+  font-size: 42px;
+}
+
+/* 6. Footer */
+.footer {
+  background-color: #111111;
+  color: #ffffff;
+  padding: 60px 0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.footer-info p {
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #d1d1d1;
+  margin-bottom: 8px;
+}
+
+/* Telefon va planshet uchun moslashuv (Responsive) */
+@media (max-width: 768px) {
+  .hero-content,
+  .feature-row,
+  .feature-row.reverse,
+  .highlights-grid,
+  .events-grid,
+  .cta-content,
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text .logo {
+    margin-bottom: 40px;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+
+  .hero-image img {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+
+  .divider {
+    margin: 0 auto 24px;
+  }
+
+  .feature-img img,
+  .events-img img {
+    width: 100%;
+    height: auto;
+  }
+
+  .menu-item {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-content {
+    align-items: center;
+  }
+}
